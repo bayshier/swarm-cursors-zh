@@ -1,0 +1,43 @@
+Swarm Rebuild — 中文文档翻译版
+================================
+
+上游项目: Swarm Rebuild (swarm-cursors)
+上游地址: https://github.com/DhvanilPatel/swarm-cursors
+上游作者: Dhvanil Patel
+上游许可证: 无（No license / All rights reserved）
+
+原始创意与动效设计: Swarm by Joel Califa
+  https://califa.github.io/swarm-site/
+  https://github.com/califa/swarm-site
+  https://joelcalifa.com
+
+翻译锚定版本: eef4b5e38dcfe30064d5272d8ce5ee738d855f80
+
+本仓库内容
+----------
+
+1. README.md —— 上游 README 的中文翻译（顶部附翻译版说明）。
+2. NOTICE    —— 本文件。
+3. media/demo.webp —— 上游 README 使用的演示动图，原样转载。
+4. media/demo.mp4  —— 上游演示视频（36 秒），原样转载。
+
+本仓库**不包含上游任何源代码**，仅为文档中文导读。文中所有指向上游
+文件的链接均已改写为该提交下的 GitHub 绝对地址。
+
+重要：许可证状况
+----------------
+
+上游 README 的 License 一节明确为 "None yet"：原版 Swarm 站点同样以
+无许可证方式发布，而上游项目改编了其中部分内容，因此上游作者要求
+在未与 Joel Califa 确认之前不要复用该项目代码。
+
+无许可证意味着默认保留所有权利。本翻译仓库据此：
+
+- 只翻译文档，不复制、不镜像、不授权任何源代码；
+- 转载的演示动图与视频版权归原作者，仅用于介绍该项目；
+- 中文翻译与原文一样不构成任何使用授权。
+
+若上游作者或 Joel Califa 对本仓库有任何异议，请提 issue，将立即下架。
+
+中文翻译版维护者: Easin (bayshier) — https://github.com/bayshier
+翻译版仓库: https://github.com/bayshier/swarm-cursors-zh
